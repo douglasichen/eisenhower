@@ -977,6 +977,14 @@
       "due": "2026-12-01",
       "importance": 3,
       "status": "skip"
+    },
+    {
+      "id": "gdr4an1",
+      "name": "essay 2 interview",
+      "course": "PHIL 250",
+      "due": "2026-12-07",
+      "importance": 3,
+      "status": "open"
     }
   ]
 }
