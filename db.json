@@ -976,7 +976,7 @@
       "course": "Personal",
       "due": "2026-12-01",
       "importance": 3,
-      "status": "open"
+      "status": "skip"
     }
   ]
 }
