@@ -992,7 +992,7 @@
       "course": "Personal",
       "due": "2026-12-10",
       "importance": 3,
-      "status": "open"
+      "status": "skip"
     }
   ]
 }
